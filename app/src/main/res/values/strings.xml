@@ -1,4 +1,10 @@
 <resources>
-    <string name="app_name">My Application5</string>
+    <string name="app_name">Мое Первое Приложение</string>
+    <string name="main_text">Мое Первое Приложение</string>
     <string name="student_info">Студент:Нелепа\nГруппа:3.2 Исип-2:</string>
+    <string name="avatar_description">Аватар</string>
+    <string name="menu_description">Меню</string>
+    <string name="like_description">Нравится</string>
+    <string name="share_description">Поделиться</string>
+    <string name="views_description">Прсмотры</string>
 </resources>
