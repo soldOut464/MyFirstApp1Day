@@ -1,4 +1,17 @@
 <resources>
-    <string name="app_name">My Application5</string>
+    <string name="app_name">Мое Первое Приложение</string>
+    <string name="main_text">Мое Первое Приложение</string>
     <string name="student_info">Студент:Нелепа\nГруппа:3.2 Исип-2:</string>
+    <string name="avatar_description">Аватар</string>
+    <string name="menu_description">Меню</string>
+    <string name="like_description">Нравится</string>
+    <string name="share_description">Поделиться</string>
+    <string name="views_description">Прсмотры</string>
+    <string name="edit_post">Edit</string>
+    <string name="remove_post">Delete</string>
+    <string name="post_hint">What’s new with you?</string>
+    <string name="save_post">To publish</string>
+    <string name="cancel_edit_hint">Editing...</string>
+    <string name="cancel_edit">Cancel</string>
+
 </resources>
